@@ -1,0 +1,121 @@
+<!-- Madison Ingargiola - September 17, 2026 -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact - Madison Ingargiola</title>
+        <link rel="stylesheet" href="styles.css">
+                <script src="contact.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Madison Ingargiola</h1>
+            <nav>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="mailto:mingargiola@student.framingham.edu">Email me</a></li>
+                </ul>
+            </nav>
+            <button id="theme-btn">Dark Mode</button>
+        </header>
+        <main>
+            <section>
+                <h2>Get in touch</h2>
+                <p>If you would like to connect about my academic projects, research interests, or opportunities in Food Science, please use the form below. I welcome professional connections and conversations about food research, laboratory work, and product development.</p>
+                
+            <form id="contact-form">
+                <fieldset>
+                    <legend>Your Information</legend>
+                    <p>
+                        <label for="fname">First Name:</label>
+                        <input type="text" id="fname" name="fname">
+                    </p>
+                    <p>
+                        <label for="lname">Last Name:</label>
+                        <input type="text" id="lname" name="lname" required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number (optional):</label>
+                        <input type="tel" id="phone" name="phone">
+                    </p>
+                    <p>
+                        <label for="visit">Preferred date to connect:</label>
+                        <input type="date" id="visit" name="visit">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Best time to reach you</legend>
+                    <input type="radio" id="morning" name="time" value="Morning">
+                    <label for="morning">Morning</label>
+                    <input type="radio" id="afternoon" name="time" value="Afternoon">
+                    <label for="afternoon">Afternoon</label>
+                    <input type="radio" id="evening" name="time" value="Evening">
+                    <label for="evening">Evening</label>
+                </fieldset>
+                <fieldset>
+                    <legend>What is the best way to reach you?</legend>
+                    <input type="radio" id="by-email" name="reply" value="Email">
+                    <label for="by-email">Email</label>
+                    <input type="radio" id="by-phone" name="reply" value="Phone">
+                    <label for="by-phone">Phone</label>
+                    <input type="radio" id="by-text" name="reply" value="Text">
+                    <label for="by-text">Text</label>
+                </fieldset>
+                <fieldset>
+                    <legend>I'm contacting you about</legend>
+                    <input type="checkbox" id="t-research" name="topic" value="Research">
+                    <label for="t-research">Research</label>
+                    <input type="checkbox" id="t-career-opportunity" name="topic" value="Career Opportunity">
+                    <label for="t-career-opportunity">Career Opportunity</label>
+                    <input type="checkbox" id="t-other" name="topic" value="Other">
+                    <label for="t-other">Other</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Your field of interest</legend>
+                    <label for="major">Select a field:</label>
+                    <select id="major" name="major">
+                        <option value="Food Science">Food Science</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Biology">Biology</option>
+                        <option value="Nutrition">Nutrition</option>
+                        <option value="Product Development">Product Development</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <label for="msg">Your message:</label>
+                    <textarea id="msg" name="msg" rows="5" cols="40"></textarea>
+                </fieldset>
+                <fieldset>
+                    <legend>How did you hear about my portfolio?</legend>
+                    <input type="radio" id="university" name="heard-about" value="University">
+                    <label for="university">University</label>
+                    <input type="radio" id="linkedin" name="heard-about" value="LinkedIn">
+                    <label for="linkedin">LinkedIn</label>
+                    <input type="radio" id="referral" name="heard-about" value="Referral">
+                    <label for="referral">Referral</label>
+                    <input type="radio" id="search-engine" name="heard-about" value="Search Engine">
+                    <label for="search-engine">Search Engine</label>
+                    <input type="radio" id="heard-other" name="heard-about" value="Other">
+                    <label for="heard-other">Other</label>
+                    <input type="text" id="heard-other-details" name="heard-other-details"
+                        aria-label="Other source details">
+                </fieldset>
+                <button type="submit" class="contact-btn">Send</button>
+                <p id="thanks"></p>
+            </form>
+          
+            </section>
+        </main>
+        <footer id="site-footer">
+            <p> Built by Madison Ingargiola, 2026</p>
+        </footer>
+    </body>
+</html>
